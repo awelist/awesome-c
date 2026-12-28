@@ -1,20 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this curated list, please cite it using the metadata below."
 title: "Awesome C"
-abstract: "A curated list of libraries, frameworks, tools, compilers, educational resources, tutorials, projects, and references related to the C programming language and systems programming."
+message: "If you reference this curated list, please cite it as below."
+type: dataset
 authors:
-  - family-names: "Himpfen"
-    given-names: "Brandon"
-license: "CC0-1.0"
-repository-code: "https://github.com/brandonhimpfen/awesome-c"
-keywords:
-  - C
-  - C programming
-  - systems programming
-  - compilers
-  - embedded systems
-  - operating systems
-  - low-level programming
-  - software development
-  - programming languages
-  - awesome list
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: "https://github.com/awelist/awesome-c"
+url: "https://github.com/awelist/awesome-c"
+license: CC0-1.0
+version: "2.2.1"
+date-released: "2026-12-28"
